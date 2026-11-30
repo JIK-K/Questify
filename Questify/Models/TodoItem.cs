@@ -1,18 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using System.Runtime.CompilerServices;
-using System.ComponentModel;
-
-namespace Questify.Models
+﻿namespace Questify.Models
 {
     public class TodoItem
     {
         public int Id { get; set; }
-        public string title { get; set; } = String.Empty;
-        public DateTime DueDate { get; set; } = DateTime.Now;
-        public DateTime DueTime { get; set; } = DateTime.Now;
+        public string Title { get; set; } = string.Empty;
+        public DateOnly DueDate { get; set; } = DateOnly.FromDateTime(DateTime.Today);
+        public TimeOnly DueTime { get; set; } = TimeOnly.FromDateTime(DateTime.Now);
         public bool IsDone { get; set; }
-
+        public DateTime CreatedAt { get; set; } = DateTime.Now;
     }
 }
